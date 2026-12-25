@@ -13,7 +13,7 @@ export default function Footer() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-5">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <Logo className="w-12 h-12 mb-4" />
+            <Logo className="h-7 w-auto mb-4 text-white" />
             <p className="text-base font-bold text-white">{site.name}</p>
             <p className="text-sm text-slate-400 mt-0.5">{site.title}</p>
             <p className="text-sm text-slate-500 mt-3 leading-relaxed max-w-[220px]">

@@ -341,8 +341,8 @@ export const experience = [
     url: "https://www.nicleon.com/",
     period: "Present",
     points: [
-      "Serving as CIO at Nicleon Labs, an AI and software company in Kigali, Rwanda, that builds systems to take repetitive work off people's hands.",
-      "The company's products include AcademX, an AI-powered school management platform for Rwandan CBC and TVET schools.",
+      "CIO at an AI and software company in Kigali, Rwanda.",
+      "Our products include AcademX, an AI-powered school management platform.",
     ],
   },
   {
@@ -351,11 +351,9 @@ export const experience = [
     logo: "/logos/rca.png",
     period: "2026 - Now",
     points: [
-      "Designing and developing AI/ML solutions for real-world applications.",
-      "Experimenting with machine learning, deep learning, NLP, computer vision, LLMs, and generative AI.",
-      "Developing and evaluating models through data preprocessing, training, validation, and performance analysis.",
-      "Exploring LLM fine-tuning, RAG pipelines, and AI model deployment.",
-      "Continuously researching emerging AI techniques and applying them through hands-on projects.",
+      "Building AI/ML solutions for real-world problems.",
+      "Training and evaluating models across NLP, computer vision, and generative AI.",
+      "Exploring LLM fine-tuning, RAG pipelines, and model deployment.",
     ],
   },
   {
@@ -364,12 +362,9 @@ export const experience = [
     logo: "/logos/rca.png",
     period: "2025 - 2026",
     points: [
-      "Studying the mathematical and computational foundations of Machine Learning and Artificial Intelligence.",
-      "Developing practical skills in supervised learning, unsupervised learning, deep learning, NLP, computer vision, and generative AI.",
-      "Implementing machine-learning concepts from scratch using Python and NumPy to develop a deeper understanding of how models work.",
-      "Building AI projects that apply machine learning to real-world problems.",
-      "Exploring modern AI technologies including Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), model fine-tuning, and speech AI.",
-      "Working with frameworks and tools including TensorFlow, Keras, PyTorch, Hugging Face, and Python ML libraries.",
+      "Studied the math and computing foundations of AI and machine learning.",
+      "Implemented ML concepts from scratch with Python and NumPy.",
+      "Built AI projects with TensorFlow, PyTorch, and Hugging Face.",
     ],
   },
 ];
