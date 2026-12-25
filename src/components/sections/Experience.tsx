@@ -58,7 +58,18 @@ export default function Experience() {
                           />
                         </span>
                       )}
-                      <p className="text-sm text-violet-300">{job.company}</p>
+                      {job.url ? (
+                        <a
+                          href={job.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-sm text-violet-300 hover:text-cyan-300 hover:underline transition-colors"
+                        >
+                          {job.company}
+                        </a>
+                      ) : (
+                        <p className="text-sm text-violet-300">{job.company}</p>
+                      )}
                     </div>
                     <ul className="space-y-2">
                       {job.points.map((p) => (

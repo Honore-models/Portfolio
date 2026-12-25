@@ -68,6 +68,25 @@ export const stackBottom = [
 
 export const projects = [
   {
+    id: 7,
+    category: "SaaS",
+    title: "AcademX",
+    subtitle: "AI-Powered School Management Platform",
+    description:
+      "A school management platform by Nicleon Labs, built for Rwanda's CBC and TVET schools. It generates clash-free timetables that can be changed in plain English, helps teachers prepare lesson plans and track syllabus progress, organizes exams, and gives students one portal for schedules, materials, and assignments.",
+    tech: ["Next.js", "Tailwind CSS"],
+    status: "Production",
+    metrics: [
+      { value: "AI", label: "Timetable Assistant" },
+      { value: "CBC + TVET", label: "Curriculum Support" },
+      { value: "4-in-1", label: "Admins, Teachers, Exams, Students" },
+    ],
+    overlay: { title: "TIMETABLE GENERATED", detail: "No Clashes Found" },
+    image: "/project_images/academx.png",
+    liveUrl: "https://academx.nicleon.com/",
+    sourceUrl: "#",
+  },
+  {
     id: 4,
     category: "SaaS",
     title: "Dinely",
@@ -315,6 +334,17 @@ export const testimonials = [
 ];
 
 export const experience = [
+  {
+    role: "Chief Information Officer (CIO)",
+    company: "Nicleon Labs",
+    logo: "/logos/nicleon.png",
+    url: "https://www.nicleon.com/",
+    period: "Present",
+    points: [
+      "Serving as CIO at Nicleon Labs, an AI and software company in Kigali, Rwanda, that builds systems to take repetitive work off people's hands.",
+      "The company's products include AcademX, an AI-powered school management platform for Rwandan CBC and TVET schools.",
+    ],
+  },
   {
     role: "Independent AI / ML Developer",
     company: "Rwanda Coding Academy - Second Year",
